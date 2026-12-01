@@ -39,6 +39,26 @@
      "valor_gasto": 358.6
     }
    ]
+  },
+  {
+   "numero": 3,
+   "data": "2026-11-30",
+   "valor": 780.0,
+   "classe": "Exterior",
+   "compras": [
+    {
+     "ticker": "GOOGL",
+     "quantidade": 0.244641,
+     "preco": 1640.3812,
+     "valor_gasto": 407.42
+    },
+    {
+     "ticker": "APH",
+     "quantidade": 0.910799,
+     "preco": 440.6065,
+     "valor_gasto": 407.42
+    }
+   ]
   }
  ]
 }
