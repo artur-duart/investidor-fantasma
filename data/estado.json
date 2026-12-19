@@ -1,19 +1,19 @@
 {
- "atualizado_em": "18/12/2026 18:20",
+ "atualizado_em": "19/12/2026 13:18",
  "inicio": "2026-09-30",
  "resumo": {
-  "patrimonio": 2362.7694875901957,
+  "patrimonio": 2364.089517802598,
   "investido": 2340.0,
   "caixa": 2.89,
-  "lucro": 22.769487590195695,
-  "ganho_capital": 18.899487590195804,
+  "lucro": 24.08951780259804,
+  "ganho_capital": 20.219517802598148,
   "dividendos": 3.8699999999999997,
   "proventos_12m": 3.8699999999999997,
-  "rentabilidade": 0.009730550252220383
+  "rentabilidade": 0.010294665727606
  },
  "benchmarks": {
   "CDI (bruto)": 2379.22,
-  "S&P 500 (IVVB11)": 2407.03
+  "S&P 500 (IVVB11)": 2349.71
  },
  "metas_classe": {
   "Exterior": 0.633,
@@ -21,8 +21,8 @@
   "Bitcoin": 0.05
  },
  "alocacao": {
-  "Exterior": 0.6753774944466736,
-  "Brasil": 0.3246225055533265,
+  "Exterior": 0.6749999241944672,
+  "Brasil": 0.32500007580553286,
   "Bitcoin": 0.0
  },
  "proximo_aporte": {
@@ -65,10 +65,10 @@
   {
    "mes": "12/26",
    "aplicado": 2340.0,
-   "patrimonio": 2362.77,
+   "patrimonio": 2364.09,
    "bench": {
     "CDI (bruto)": 2379.22,
-    "S&P 500 (IVVB11)": 2407.03
+    "S&P 500 (IVVB11)": 2349.71
    }
   }
  ],
@@ -88,7 +88,7 @@
    "rentabilidade": -0.009624798748093008,
    "saldo": 383.49000549316406,
    "proventos": 0.32,
-   "pct_carteira": 0.16250406324128316,
+   "pct_carteira": 0.16241321523309948,
    "pct_ideal": 0.026416666666666668,
    "comprar": false
   },
@@ -101,13 +101,13 @@
    "quantidade": 11.0,
    "custo": 358.6,
    "preco_medio": 32.6,
-   "preco_atual": 34.779998779296875,
+   "preco_atual": 34.900001525878906,
    "preco_local": null,
-   "variacao": 0.06687112819929064,
-   "rentabilidade": 0.07392634292321688,
-   "saldo": 382.5799865722656,
+   "variacao": 0.07055219404536528,
+   "rentabilidade": 0.07760740876929145,
+   "saldo": 383.90001678466797,
    "proventos": 2.53,
-   "pct_carteira": 0.16211844231204336,
+   "pct_carteira": 0.16258686057243338,
    "pct_ideal": 0.026416666666666668,
    "comprar": false
   },
@@ -120,7 +120,7 @@
    "quantidade": 0.0,
    "custo": 0,
    "preco_medio": null,
-   "preco_atual": 25.8799991607666,
+   "preco_atual": 25.940000534057617,
    "preco_local": null,
    "variacao": null,
    "rentabilidade": null,
@@ -139,7 +139,7 @@
    "quantidade": 0.0,
    "custo": 0,
    "preco_medio": null,
-   "preco_atual": 42.099998474121094,
+   "preco_atual": 42.029998779296875,
    "preco_local": null,
    "variacao": null,
    "rentabilidade": null,
@@ -158,7 +158,7 @@
    "quantidade": 0.0,
    "custo": 0,
    "preco_medio": null,
-   "preco_atual": 27.59000015258789,
+   "preco_atual": 27.670000076293945,
    "preco_local": null,
    "variacao": null,
    "rentabilidade": null,
@@ -196,7 +196,7 @@
    "quantidade": 0.0,
    "custo": 0,
    "preco_medio": null,
-   "preco_atual": 35.79999923706055,
+   "preco_atual": 35.849998474121094,
    "preco_local": null,
    "variacao": null,
    "rentabilidade": null,
@@ -234,7 +234,7 @@
    "quantidade": 0.0,
    "custo": 0,
    "preco_medio": null,
-   "preco_atual": 21.8799991607666,
+   "preco_atual": 21.829999923706055,
    "preco_local": null,
    "variacao": null,
    "rentabilidade": null,
@@ -253,7 +253,7 @@
    "quantidade": 0.0,
    "custo": 0,
    "preco_medio": null,
-   "preco_atual": 31.719999313354492,
+   "preco_atual": 31.559999465942383,
    "preco_local": null,
    "variacao": null,
    "rentabilidade": null,
@@ -272,7 +272,7 @@
    "quantidade": 0.0,
    "custo": 0,
    "preco_medio": null,
-   "preco_atual": 47.380001068115234,
+   "preco_atual": 47.310001373291016,
    "preco_local": null,
    "variacao": null,
    "rentabilidade": null,
@@ -291,7 +291,7 @@
    "quantidade": 0.0,
    "custo": 0,
    "preco_medio": null,
-   "preco_atual": 28.489999771118164,
+   "preco_atual": 28.520000457763672,
    "preco_local": null,
    "variacao": null,
    "rentabilidade": null,
@@ -316,7 +316,7 @@
    "rentabilidade": 0.09087357350898745,
    "saldo": 425.2106936685051,
    "proventos": 0.23,
-   "pct_carteira": 0.18018322372161105,
+   "pct_carteira": 0.1800824921666165,
    "pct_ideal": 0.03165,
    "comprar": false
   },
@@ -335,7 +335,7 @@
    "rentabilidade": -0.050853306869924626,
    "saldo": 369.5872103207294,
    "proventos": 0.58,
-   "pct_carteira": 0.15661274750014267,
+   "pct_carteira": 0.156525193036071,
    "pct_ideal": 0.03165,
    "comprar": false
   },
@@ -354,7 +354,7 @@
    "rentabilidade": -0.03631969993619835,
    "saldo": 392.4126278519941,
    "proventos": 0.21,
-   "pct_carteira": 0.16628502850063265,
+   "pct_carteira": 0.16619206674122347,
    "pct_ideal": 0.03165,
    "comprar": false
   },
@@ -373,7 +373,7 @@
    "rentabilidade": -0.0020152086703211793,
    "saldo": 406.59896368353776,
    "proventos": 0,
-   "pct_carteira": 0.1722964947242872,
+   "pct_carteira": 0.17220017225055625,
    "pct_ideal": 0.03165,
    "comprar": false
   },
@@ -690,8 +690,8 @@
    "quantidade": 0.0,
    "custo": 0,
    "preco_medio": null,
-   "preco_atual": 258492.6139844954,
-   "preco_local": 45523.69140625,
+   "preco_atual": 267783.8345206082,
+   "preco_local": 47159.98828125,
    "variacao": null,
    "rentabilidade": null,
    "saldo": 0.0,
