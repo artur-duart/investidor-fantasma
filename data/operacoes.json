@@ -59,6 +59,20 @@
      "valor_gasto": 407.42
     }
    ]
+  },
+  {
+   "numero": 4,
+   "data": "2026-12-30",
+   "valor": 780.0,
+   "classe": "Bitcoin",
+   "compras": [
+    {
+     "ticker": "BTC",
+     "quantidade": 0.002875,
+     "preco": 272496.4553,
+     "valor_gasto": 783.43
+    }
+   ]
   }
  ]
 }
